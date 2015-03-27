@@ -93,5 +93,19 @@ markdown:
 ```
 
 ## Plugins
+As of now, there are three plugins available.
+
+- footnotes
+- sub
+- sup
+
+These can be enabled in the global `_config.yml` like so:
+``` yaml
+markdown:
+  plugins:
+    - markdown-it-footnote
+    - markdown-it-sub
+    - markdown-it-sup
+```
 
 [Markdown-it]: https://github.com/markdown-it/markdown-it
