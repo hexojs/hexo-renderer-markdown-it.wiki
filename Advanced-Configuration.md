@@ -108,4 +108,26 @@ markdown:
     - markdown-it-sup
 ```
 
+## All options configuration
+``` yaml
+# Markdown-it config
+## Docs: https://github.com/celsomiranda/hexo-renderer-markdown-it/wiki
+markdown:
+  render:
+    html: true
+    xhtmlOut: false
+    breaks: true
+    linkify: true
+    typographer: true
+    quotes: '“”‘’'
+  plugins:
+    - markdown-it-footnote
+    - markdown-it-sup
+    - markdown-it-sub
+  anchors:
+    level: 2
+    permalink: true
+    permalinkClass: header-anchor
+    permalinkSymbol: ¶
+```
 [Markdown-it]: https://github.com/markdown-it/markdown-it
