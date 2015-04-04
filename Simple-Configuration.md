@@ -13,6 +13,15 @@ To enable `zero` mode your `_config.yml` has to look like this:
 markdown: 'zero'
 ```
 
+### Default (GFM)
+Using the `default` option will make the parser behave like the github spec.
+
+To enable this mode your `_config.yml` should look like this:
+``` yaml
+# Markdown-it config
+## Docs: https://github.com/celsomiranda/hexo-renderer-markdown-it/wiki/
+markdown: 'default'
+``` 
 ### CommonMark
 `CommonMark` gives you a little more functionality than the `Zero` preset. This setting will force the plugin to use whatever is the most recent [CommonMark] spec.
 
