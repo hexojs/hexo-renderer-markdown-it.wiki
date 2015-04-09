@@ -6,6 +6,5 @@ If you're really good at writing docs and dedicated enough to help me improve th
 - [x] [Getting started](https://github.com/celsomiranda/hexo-renderer-markdown-it/wiki/Getting-Started)
 - [x] [Simple configuration](https://github.com/celsomiranda/hexo-renderer-markdown-it/wiki/Simple-Configuration)
 - [x] [Advanced configuration](https://github.com/celsomiranda/hexo-renderer-markdown-it/wiki/Advanced-Configuration)
-- [ ] ~~Changelog~~
-- [ ] ~~Contributions~~
+
 
