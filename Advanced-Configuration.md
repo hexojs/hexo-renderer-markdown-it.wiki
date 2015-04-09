@@ -74,22 +74,28 @@ markdown:
     quotes: '“”‘’'
 ```
 
-## Header Anchors
-Header anchors enable you to automatically create ID's for the headings so you can link back to them. This introduces a limitation though. 
+## Automatic Headline ID's
+Enables you to automatically create ID's for the headings so you can link back to them. Since a valid html document can't have two elements with equal id's, every heading ID that is added will be checked against others already given.
 
-If you use the same exact title, even if across different heading levels you create a DOM collision, because an ID should be unique to an element.
+If the `title` id is already given, this will change the subsequent ones to `title-v2`, `title-v3`, etc&hellip;
+
+That `v` is the default collisionSuffix, which you can change.
 
 Enable them in the global `_config.yml` like so:
 
 ``` yaml
 markdown:
   anchors:
-    level: 2           # Minimum level for ID creation. Only creates ID's from that level and down. [h2, - , h6]
-    slugify            # `NO VALUE!` Uses the slugify function to make the id's into slugs. (Don't remove) 
-    permalink: false              # If `true`, creates an anchor tag with a permalink besides the heading.
-    permalinkClass: header-anchor # Class used for the permalink anchor tag.
-    permalinkSymbol: ¶            # The symbol used to make the permalink
-
+    # Minimum level for ID creation. (Ex. h2 to h6)
+    level: 2
+    # A suffix that is prepended to the number given if the ID is repeated.
+    collisionSuffix: 'v'           
+    # If `true`, creates an anchor tag with a permalink besides the heading.
+    permalink: false              
+    # Class used for the permalink anchor tag.
+    permalinkClass: header-anchor 
+    # The symbol used to make the permalink
+    permalinkSymbol: ¶
 ```
 
 ## Plugins
@@ -126,6 +132,7 @@ markdown:
     - markdown-it-sub
   anchors:
     level: 2
+    collisionSuffix: 'v'
     permalink: true
     permalinkClass: header-anchor
     permalinkSymbol: ¶
