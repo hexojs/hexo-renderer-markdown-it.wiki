@@ -104,6 +104,7 @@ As of now, there are three plugins available.
 - footnotes
 - sub
 - sup
+- abbr
 
 These can be enabled in the global `_config.yml` like so:
 ``` yaml
@@ -112,6 +113,7 @@ markdown:
     - markdown-it-footnote
     - markdown-it-sub
     - markdown-it-sup
+    - markdown-it-abbr
 ```
 
 ## All options configuration
@@ -130,6 +132,7 @@ markdown:
     - markdown-it-footnote
     - markdown-it-sup
     - markdown-it-sub
+    - markdown-it-abbr
   anchors:
     level: 2
     collisionSuffix: 'v'
