@@ -99,21 +99,22 @@ markdown:
 ```
 
 ## Plugins
-As of now, there are three plugins available.
-
-- footnotes
-- sub
-- sup
-- abbr
+Available plugins:
+- markdown-it-abbr
+- markdown-it-footnote
+- markdown-it-ins
+- markdown-it-sub
+- markdown-it-sup
 
 These can be enabled in the global `_config.yml` like so:
 ``` yaml
 markdown:
   plugins:
+    - markdown-it-abbr
     - markdown-it-footnote
+    - markdown-it-ins
     - markdown-it-sub
     - markdown-it-sup
-    - markdown-it-abbr
 ```
 
 ## All options configuration
@@ -129,10 +130,11 @@ markdown:
     typographer: true
     quotes: '“”‘’'
   plugins:
-    - markdown-it-footnote
-    - markdown-it-sup
-    - markdown-it-sub
     - markdown-it-abbr
+    - markdown-it-footnote
+    - markdown-it-ins
+    - markdown-it-sub
+    - markdown-it-sup
   anchors:
     level: 2
     collisionSuffix: 'v'
