@@ -89,13 +89,17 @@ markdown:
     # Minimum level for ID creation. (Ex. h2 to h6)
     level: 2
     # A suffix that is prepended to the number given if the ID is repeated.
-    collisionSuffix: 'v'           
+    collisionSuffix: ''           
     # If `true`, creates an anchor tag with a permalink besides the heading.
     permalink: false              
     # Class used for the permalink anchor tag.
     permalinkClass: header-anchor 
     # The symbol used to make the permalink
     permalinkSymbol: ¶
+    # Transform anchor to (1) lower case; (2) upper case
+    case: 0
+    # Replace space with a character
+    separator: '-'
 ```
 
 ## Plugins
