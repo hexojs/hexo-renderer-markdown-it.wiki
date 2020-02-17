@@ -93,7 +93,9 @@ markdown:
     # If `true`, creates an anchor tag with a permalink besides the heading.
     permalink: false              
     # Class used for the permalink anchor tag.
-    permalinkClass: header-anchor 
+    permalinkClass: header-anchor
+    # Set to 'right' to add permalink after heading
+    permalinkSide: 'left'
     # The symbol used to make the permalink
     permalinkSymbol: ¶
     # Transform anchor to (1) lower case; (2) upper case
@@ -144,6 +146,7 @@ markdown:
     collisionSuffix: 'v'
     permalink: true
     permalinkClass: header-anchor
+    permalinkSide: 'left'
     permalinkSymbol: ¶
 ```
 [Markdown-it]: https://github.com/markdown-it/markdown-it
