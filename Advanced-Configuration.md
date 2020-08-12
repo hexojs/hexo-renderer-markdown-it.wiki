@@ -1,6 +1,26 @@
 With `hexo-renderer-markdown-it` you're able to pass very specific configurations to the [Markdown-it] parser.
 
-## Available Settings (Explained)
+## [Preset](https://markdown-it.github.io/markdown-it/#MarkdownIt.new) options
+
+``` yml
+markdown:
+  preset: 'default'
+```
+
+- **"commonmark"** - configures parser to strict [CommonMark](https://commonmark.org/) mode.
+- **"default"** - similar to [GFM](https://github.github.com/gfm/), used when no preset name given. Enables all available rules, but still without html, typographer & autolinker.
+- **"zero"** - all rules disabled. Useful to quickly setup your config via `.enable()`. For example, when you need only `bold` and `italic` markup and nothing else.
+
+Note that the [default](https://github.com/hexojs/hexo-renderer-markdown-it#options) render and anchor options override some options in the preset. If you prefer to have the preset only:
+
+``` yml
+markdown:
+  preset: 'default'
+  render:
+  anchors:
+```
+
+## Render options
 ### html
 The `html` setting defines whether or not HTML content inside the document should be escaped or passed to the final result.
 
