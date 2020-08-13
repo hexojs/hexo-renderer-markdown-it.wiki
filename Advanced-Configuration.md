@@ -82,8 +82,6 @@ quotes: '«»“”' # "double" will be turned into «single»
 
 ### Example configuration
 ``` yaml
-# Markdown-it config
-## Docs: https://github.com/celsomiranda/hexo-renderer-markdown-it/wiki
 markdown:
   render:
     html: true
@@ -92,6 +90,38 @@ markdown:
     linkify: true
     typographer: true
     quotes: '“”‘’'
+```
+
+## Manage rules
+
+Certain rules are enabled or disabled depending on the [preset](#preset-options). For example, "zero" preset disables all rules, to enable specific rules:
+
+``` yml
+markdown:
+  preset: 'zero'
+
+  # Single rule
+  enable_rules: 'link'
+
+  # Multiple rules
+  enable_rules:
+    - 'link'
+    - 'image'
+```
+
+"default" preset enables all rules, to disable specific rules:
+
+``` yml
+markdown:
+  preset: 'default'
+
+  # Single rule
+  disable_rules: 'link'
+
+  # Multiple rules
+  disable_rules:
+    - 'link'
+    - 'image'
 ```
 
 ## Automatic Headline ID's
