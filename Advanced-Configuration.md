@@ -51,6 +51,36 @@ breaks: false # Parser will ignore line breaks in the source document.
               #Default double line break creates paragraph is still supported
 ```
 
+### langPrefix
+Add a prefix to the class name of code blocks (when a language is specified).
+
+``` yaml
+langPrefix: 'language-' # default
+```
+
+_This option only applies when both Hexo's built-in highlighters are [**disabled**](https://hexo.io/docs/syntax-highlight#Disabled)._
+
+**Example:**
+
+``` yml
+langPrefix: 'lang-'
+```
+
+Source:
+````
+``` js
+example
+```
+````
+
+HTML:
+
+```html
+<pre>
+<code class="lang-js">example</code>
+</pre>
+```
+
 ### linkify
 The parser has the ability to inline links pasted directly into the text. If you write a piece of text that looks like a link it will be rendered as `<a src="http://example.com">http://example.com</a>`.
 
