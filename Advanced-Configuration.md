@@ -185,7 +185,7 @@ markdown:
 ```
 
 ## Plugins
-Available plugins:
+Included plugins:
 - markdown-it-abbr
 - markdown-it-cjk-breaks
 - markdown-it-container
@@ -197,7 +197,7 @@ Available plugins:
 - markdown-it-sub
 - markdown-it-sup
 
-These can be individually enabled in the global `_config.yml` like so:
+Plugins are not enabled by default, to enable:
 ``` yaml
 markdown:
   plugins:
