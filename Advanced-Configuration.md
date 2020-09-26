@@ -202,7 +202,8 @@ These can be individually enabled in the global `_config.yml` like so:
 markdown:
   plugins:
     - markdown-it-abbr
-    - ...
+    # installed external plugins also can be enabled
+    - markdown-it-table-of-contents
 ```
 
 ### Plugin option
