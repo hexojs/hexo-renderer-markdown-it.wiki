@@ -157,20 +157,34 @@ markdown:
 ## Plugins
 Available plugins:
 - markdown-it-abbr
+- markdown-it-cjk-breaks
+- markdown-it-container
+- markdown-it-deflist
+- markdown-it-emoji
 - markdown-it-footnote
 - markdown-it-ins
+- markdown-it-mark
 - markdown-it-sub
 - markdown-it-sup
 
-These can be enabled in the global `_config.yml` like so:
+These can be individually enabled in the global `_config.yml` like so:
 ``` yaml
 markdown:
   plugins:
     - markdown-it-abbr
-    - markdown-it-footnote
-    - markdown-it-ins
-    - markdown-it-sub
-    - markdown-it-sup
+    - ...
+```
+
+### Plugin option
+
+``` yaml
+markdown:
+  plugins:
+    - name: 'markdown-it-emoji'
+      shortcuts:
+        laughing: ':D'
+    - name: 'other-plugin'
+      options: ...
 ```
 
 ## All options configuration
