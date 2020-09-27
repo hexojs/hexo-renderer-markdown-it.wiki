@@ -212,8 +212,9 @@ markdown:
 markdown:
   plugins:
     - name: 'markdown-it-emoji'
-      shortcuts:
-        laughing: ':D'
+      options:
+        shortcuts:
+          laughing: ':D'
     - name: 'other-plugin'
       options: ...
 ```
