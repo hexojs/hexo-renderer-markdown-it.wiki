@@ -160,6 +160,13 @@ markdown:
     - 'image'
 ```
 
+### Available rules
+
+Since the rules are subject to change, it's better to check the Markdown-it's source code for up-to-date rules. Look for the `_rules` variable in the following files:
+- [parser_block.js](https://github.com/markdown-it/markdown-it/blob/master/lib/parser_block.js)
+- [parser_core.js](https://github.com/markdown-it/markdown-it/blob/master/lib/parser_core.js)
+- [parser_inline.js](https://github.com/markdown-it/markdown-it/blob/master/lib/parser_inline.js)
+
 ## Automatic Headline ID's
 Enables you to automatically create ID's for the headings so you can link back to them. A valid html document cannot have two elements with duplicate id value, for example if `title` id is already used, subsequent `title` values will be updated to `title-2`, `title-3` and so on.
 
