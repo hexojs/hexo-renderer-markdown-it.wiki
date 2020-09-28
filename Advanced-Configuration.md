@@ -1,4 +1,10 @@
-With `hexo-renderer-markdown-it` you're able to pass very specific configurations to the [Markdown-it] parser.
+## Table of contents
+
+- [Preset options](#preset-options)
+- [Render options](#render-options)
+- [Manage rules](#manage-rules)
+- [Automatic Headline ID's](#automatic-headline-ids)
+- [Plugins](#plugins)
 
 ## [Preset](https://markdown-it.github.io/markdown-it/#MarkdownIt.new) options
 
