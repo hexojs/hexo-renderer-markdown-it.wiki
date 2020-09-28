@@ -155,13 +155,9 @@ markdown:
 ```
 
 ## Automatic Headline ID's
-Enables you to automatically create ID's for the headings so you can link back to them. Since a valid html document can't have two elements with equal id's, every heading ID that is added will be checked against others already given.
+Enables you to automatically create ID's for the headings so you can link back to them. A valid html document cannot have two elements with duplicate id value, for example if `title` id is already used, subsequent `title` values will be updated to `title-2`, `title-3` and so on.
 
-If the `title` id is already given, this will change the subsequent ones to `title-v2`, `title-v3`, etc&hellip;
-
-That `v` is the default collisionSuffix, which you can change.
-
-Enable them in the global `_config.yml` like so:
+Default options:
 
 ``` yaml
 markdown:
